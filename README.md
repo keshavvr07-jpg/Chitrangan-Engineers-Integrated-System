@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chitrangan Enterprises — Integrated Management System
 
 A full-stack industrial fabrication & engineering website and enterprise operations platform built with **Java 17**, **Spring Boot 3.5.6**, **Spring Security**, **Spring Data JPA / Hibernate**, **MySQL**, **OpenPDF**, **Bootstrap 5**, and **Chart.js**.
@@ -140,3 +141,6 @@ When `AI_API_KEY` is not set or the upstream provider is unavailable/rate-limite
 - **Secure Customer Portal Queries**: Signed-in `ROLE_CUSTOMER` users can ask about their own enquiries, projects, and invoices with strict ownership checks.
 - **Human Support Handover**: Saves context summaries, notifies admins, and tracks `OPEN` / `IN_PROGRESS` / `RESOLVED` status without falsely claiming live agents are online.
 - **Admin Console (`#/ai-chatbot`)**: Usage & cost analytics, conversation transcript viewer, collected enquiries, human support tracking, custom RAG knowledge CRUD, and safe AI settings (never secrets).
+=======
+# Chitrangan-Engineers-Integrated-System
+>>>>>>> 29c33b30fc471d9674796adc988090af3341fc73
