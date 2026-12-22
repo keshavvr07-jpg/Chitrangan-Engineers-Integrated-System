@@ -1,0 +1,6 @@
+target/
+uploads/
+config/local.env
+.vscode/
+.idea/
+*.log

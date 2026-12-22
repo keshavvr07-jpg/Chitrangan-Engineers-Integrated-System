@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Console | Chitrangan Enterprises</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="/css/base.css" rel="stylesheet"><link href="/css/site.css" rel="stylesheet"><link href="/css/app.css" rel="stylesheet">
+</head>
+<body class="app">
+<div class="app-shell" id="appShell">
+<aside class="sidebar" id="sidebar">
+ <a class="brand" href="/index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#1E3243"/><path d="M12 34 32 15l20 19" fill="none" stroke="#C88450" stroke-width="5" stroke-linecap="round"/><path d="M20 32v19h24V32" fill="none" stroke="#F8F6F1" stroke-width="4"/><rect x="28" y="38" width="8" height="13" fill="#C88450"/></svg><span><b>Chitrangan Enterprises</b><small>Admin Console</small></span></a>
+ <nav class="side-nav">
+  <a href="#/" title="Dashboard"><i class="bi bi-grid-1x2"></i><span class="nav-txt">Dashboard</span></a>
+  <a href="#/analytics" title="Analytics &amp; Reports"><i class="bi bi-graph-up-arrow"></i><span class="nav-txt">Analytics &amp; Reports</span></a>
+
+  <div class="side-label">Website CMS</div>
+  <div class="side-group open" id="cmsGroup">
+   <button type="button" class="side-group-btn" id="cmsGroupBtn" aria-expanded="true"><i class="bi bi-globe2"></i><span class="nav-txt">Website Management</span><i class="bi bi-chevron-down chev"></i></button>
+   <div class="side-sub">
+    <a href="#/cms/company"><i class="bi bi-building-gear"></i><span class="nav-txt">Company Information</span></a>
+    <a href="#/cms/homepage"><i class="bi bi-layout-text-window-reverse"></i><span class="nav-txt">Homepage Editor</span></a>
+    <a href="#/cms/about"><i class="bi bi-info-circle"></i><span class="nav-txt">About Us</span></a>
+    <a href="#/catalog"><i class="bi bi-tools"></i><span class="nav-txt">Services</span></a>
+    <a href="#/gallery"><i class="bi bi-images"></i><span class="nav-txt">Project Gallery</span></a>
+    <a href="#/cms/testimonials"><i class="bi bi-chat-quote"></i><span class="nav-txt">Testimonials</span></a>
+    <a href="#/cms/faqs"><i class="bi bi-question-circle"></i><span class="nav-txt">FAQs &amp; Banners</span></a>
+    <a href="#/cms/media"><i class="bi bi-collection"></i><span class="nav-txt">Media Library</span></a>
+    <a href="#/cms/contact"><i class="bi bi-share"></i><span class="nav-txt">Contact &amp; Social</span></a>
+   </div>
+  </div>
+
+  <div class="side-label">People &amp; Operations</div>
+  <a href="#/customers" title="Customer Management"><i class="bi bi-people"></i><span class="nav-txt">Customer Management</span></a>
+  <a href="#/employees" title="Employee Management"><i class="bi bi-person-badge"></i><span class="nav-txt">Employee Management</span></a>
+  <a href="#/suppliers" title="Supplier Management"><i class="bi bi-truck"></i><span class="nav-txt">Supplier Management</span></a>
+  <a href="#/enquiries" title="Enquiries &amp; Quotations"><i class="bi bi-inbox"></i><span class="nav-txt">Enquiries &amp; Quotes</span></a>
+  <a href="#/projects" title="Projects"><i class="bi bi-building"></i><span class="nav-txt">Projects</span></a>
+  <a href="#/tasks" title="Tasks"><i class="bi bi-list-check"></i><span class="nav-txt">Tasks</span></a>
+
+  <div class="side-label">Inventory &amp; Finance</div>
+  <a href="#/inventory" title="Inventory"><i class="bi bi-box-seam"></i><span class="nav-txt">Inventory</span></a>
+  <a href="#/purchase-orders" title="Purchase Orders"><i class="bi bi-cart-check"></i><span class="nav-txt">Purchase Orders</span></a>
+  <a href="#/finance" title="Invoices &amp; Payments"><i class="bi bi-receipt"></i><span class="nav-txt">Invoices &amp; Payments</span></a>
+
+  <div class="side-label">System</div>
+  <a href="#/ai-chatbot" title="AI Chatbot"><i class="bi bi-stars"></i><span class="nav-txt">AI Chatbot</span></a>
+  <a href="#/messages" title="Contact Messages"><i class="bi bi-chat-left-text"></i><span class="nav-txt">Messages</span> <span class="badge-n" id="msgBadge" hidden></span></a>
+  <a href="#/notifications" title="Notifications"><i class="bi bi-bell"></i><span class="nav-txt">Notifications</span> <span class="badge-n js-notif-badge" hidden></span></a>
+  <a href="#/activity" title="Activity Logs"><i class="bi bi-clock-history"></i><span class="nav-txt">Activity Logs</span></a>
+  <a href="#/settings" title="Settings"><i class="bi bi-gear"></i><span class="nav-txt">Settings</span></a>
+  <a href="#/profile" title="My Profile"><i class="bi bi-person-circle"></i><span class="nav-txt">My Profile &amp; Photo</span></a>
+  <a href="/index.html" target="_blank" title="Visit Website"><i class="bi bi-box-arrow-up-right"></i><span class="nav-txt">Visit Website</span></a>
+ </nav>
+ <div class="side-foot">
+  <div class="user-row">
+   <img class="avatar-img avatar-sm js-my-avatar" src="/images/default-avatar.svg" alt="Profile">
+   <div class="min-w-0"><b id="userName" class="text-truncate"></b><span id="userEmail" class="text-truncate"></span></div>
+  </div>
+  <a href="#" id="signOut"><i class="bi bi-box-arrow-right"></i> <span>Sign out</span></a>
+ </div>
+</aside>
+<div class="app-main">
+ <header class="topbar">
+  <button class="btn btn-soft btn-sm d-lg-none" id="menuBtn" type="button" aria-label="Open menu"><i class="bi bi-list"></i></button>
+  <button class="btn btn-soft btn-sm d-none d-lg-inline-flex" id="collapseSidebarBtn" type="button" aria-label="Toggle sidebar" title="Collapse sidebar"><i class="bi bi-layout-sidebar-inset"></i></button>
+  <h1 id="pageTitle" class="text-truncate">Loading</h1>
+  <div class="global-search d-none d-md-block">
+   <i class="bi bi-search gs-ico"></i>
+   <input type="search" id="globalSearchInput" class="form-control" placeholder="Search customers, enquiries, projects, invoices..." autocomplete="off">
+   <div class="gs-results" id="globalSearchResults" hidden></div>
+  </div>
+  <div class="topbar-right">
+   <div class="dropdown d-none d-sm-block">
+    <button class="btn btn-bronze btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-plus-lg"></i> Quick</button>
+    <ul class="dropdown-menu dropdown-menu-end">
+     <li><a class="dropdown-item" href="#/analytics"><i class="bi bi-graph-up-arrow me-2"></i>Analytics &amp; Reports</a></li>
+     <li><a class="dropdown-item" href="#/cms/homepage"><i class="bi bi-layout-text-window-reverse me-2"></i>Edit Homepage</a></li>
+     <li><a class="dropdown-item" href="#/ai-chatbot"><i class="bi bi-stars me-2"></i>AI Chatbot</a></li>
+     <li><a class="dropdown-item" href="#/cms/media"><i class="bi bi-collection me-2"></i>Media Library</a></li>
+     <li><hr class="dropdown-divider"></li>
+     <li><a class="dropdown-item" href="#/enquiries"><i class="bi bi-inbox me-2"></i>Enquiries &amp; Quotes</a></li>
+     <li><a class="dropdown-item" href="#/finance"><i class="bi bi-receipt me-2"></i>Invoices &amp; Payments</a></li>
+    </ul>
+   </div>
+   <a class="icon-btn" href="#/notifications" aria-label="Notifications" title="Notifications"><i class="bi bi-bell"></i><span class="dot-badge js-notif-badge" hidden></span></a>
+   <a class="top-profile-chip" href="#/profile">
+    <img class="avatar-img avatar-sm js-my-avatar" src="/images/default-avatar.svg" alt="Profile">
+    <span class="d-none d-xl-inline" id="topUserName"></span>
+   </a>
+  </div>
+ </header>
+ <div class="content" id="view"></div>
+</div>
+<div class="scrim" id="scrim"></div>
+</div>
+<div class="modal fade" id="appModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-dialog-scrollable" id="appModalDialog"><div class="modal-content"><div class="modal-header"><h2 class="modal-title h5" id="appModalTitle"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body" id="appModalBody"></div><div class="modal-footer" id="appModalFooter"></div></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="/js/core.js"></script><script src="/js/app.js"></script><script src="/admin/admin.js"></script><script src="/admin/admin-modules.js"></script><script src="/admin/admin-analytics.js"></script><script src="/admin/admin-cms.js"></script><script src="/admin/admin-ai.js"></script>
+</body>
+</html>

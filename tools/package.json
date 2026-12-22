@@ -1,0 +1,1 @@
+{ "name": "chitrangan-dev-tools", "private": true, "description": "Optional offline UI smoke test. Run: npm install && node ui_smoke_test.js", "devDependencies": { "jsdom": "^31.3.0" } }
